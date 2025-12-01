@@ -1,0 +1,2 @@
+Ini isi file dari tugas OOP!
+Semangat belajar Exception Handling dan File I/O 😎🔥
